@@ -1,7 +1,7 @@
 # 01.非機能要望
 ## REQ-0003 認証処理
 # 02.業務要望
-## REQ-0001 要望1
+## [text](https://github.com/mizo432/modulith-learning/wiki/REQ%E2%80%900001-%E5%88%9D%E6%9C%9F%E6%A9%9F%E8%83%BD)
 ## REQ-0002 要望2
 # 02.業務要件
 ## R001 業務機能
